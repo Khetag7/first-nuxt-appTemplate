@@ -1,0 +1,7 @@
+@use '@/assets/styles/variables' as *;
+
+h1
+{
+  color: red;
+  @include g-btn;
+}
